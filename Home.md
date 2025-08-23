@@ -38,3 +38,4 @@ O projeto será desenvolvido seguindo uma arquitetura em camadas com a seguinte 
 
 ## **Links Úteis**
 * [Quadro de Tarefas (Trello)](https://trello.com/b/5hQKexAY/gestao-de-projetos-de-software)
+* [Tabela INVEST](https://docs.google.com/spreadsheets/d/14qPVIBc6fPUorHWWQF9X9eV0W1m1LFR0U3zZ6OgUv00/edit?usp=sharing)

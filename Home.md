@@ -34,6 +34,7 @@ O projeto será desenvolvido seguindo uma arquitetura em camadas com a seguinte 
 * **Frontend**: React 
 * **Backend**: .NET 8 (C#) 
 * **Banco de Dados**: SQL Server 
+* **Notícias**: Integração com API do Open News
 * **Inteligência Artificial**: Integração com a API do Google AI Studio 
 
 ## **Links Úteis**

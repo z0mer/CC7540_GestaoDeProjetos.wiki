@@ -42,3 +42,6 @@ O projeto será desenvolvido seguindo uma arquitetura em camadas com a seguinte 
 * [Tabela INVEST](https://docs.google.com/spreadsheets/d/14qPVIBc6fPUorHWWQF9X9eV0W1m1LFR0U3zZ6OgUv00/edit?usp=sharing)
 * [MoSCoW e Gherkin](https://carola-fei.notion.site/LAB-03-25f6108e412680cca210ddd341b09d7a?source=copy_link)
 * [KASH - Personal Finance Manager](https://kash-frontend-psi.vercel.app)
+
+## **Retro da Sprint 1**
+![Retro dia 26](https://github.com/z0mer/CC7540_GestaoDeProjetos/blob/main/IMG-20250926-WA0151.jpg)

@@ -37,8 +37,12 @@ O projeto será desenvolvido seguindo uma arquitetura em camadas com a seguinte 
 * **Notícias**: Integração com API do Open News
 * **Inteligência Artificial**: Integração com a API do Google AI Studio 
 
+## **Quadros de Tarefas**
+Utilizamos o Trello para a organização da Sprint 1, mas como não encontramos algumas funcionalidades que necessitávamos, decidimos fazer uma  migração para o JIRA na Sprint 2. 
+* [Quadro de Tarefas - SPRINT 1](https://trello.com/b/5hQKexAY/gestao-de-projetos-de-software)
+* [Quadro de Tarefas - SPRINT 2](https://annacarolrpz.atlassian.net/jira/software/projects/SCRUM/boards/1)
+
 ## **Links Úteis**
-* [Quadro de Tarefas (Trello)](https://trello.com/b/5hQKexAY/gestao-de-projetos-de-software)
 * [Tabela INVEST](https://docs.google.com/spreadsheets/d/14qPVIBc6fPUorHWWQF9X9eV0W1m1LFR0U3zZ6OgUv00/edit?usp=sharing)
 * [MoSCoW e Gherkin](https://carola-fei.notion.site/LAB-03-25f6108e412680cca210ddd341b09d7a?source=copy_link)
 * [KASH - Personal Finance Manager](https://kash-frontend-psi.vercel.app)

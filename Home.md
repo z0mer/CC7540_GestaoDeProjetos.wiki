@@ -48,4 +48,4 @@ Utilizamos o Trello para a organização da Sprint 1, mas como não encontramos 
 * [KASH - Personal Finance Manager](https://kash-frontend-psi.vercel.app)
 
 ## **Retro da Sprint 1**
-![Retro dia 26](https://github.com/z0mer/CC7540_GestaoDeProjetos/blob/main/IMG-20250926-WA0151.jpg)
+![Retro dia 26](https://github.com/z0mer/CC7540_GestaoDeProjetos/blob/main/IMG/IMG-20250926-WA0151.jpg)
